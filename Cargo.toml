@@ -1,23 +1,24 @@
 [package]
-name = "duf"
+name = "sigmaos-duf"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
 description = "SigmaOS component: duf"
-repository = "https://github.com/AaryanSinghChauhan09/duf"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-duf"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "duf_lib"
+name = "sigmaos_duf_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
 [dependencies]
 thiserror = "1.0"
+libc = "0.2"
 log = "0.4"
 
 [dev-dependencies]
@@ -30,3 +31,7 @@ default = []
 opt-level = 3
 lto = true
 codegen-units = 1
+
+[[bin]]
+name = "sigmaos-duf"
+path = "src/main.rs"

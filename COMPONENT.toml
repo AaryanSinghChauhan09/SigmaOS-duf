@@ -1,17 +1,17 @@
 [component]
-name = "duf"
+name = "SigmaOS-duf"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS duf component"
+description = "df-style disk-free table: mount enumeration, statvfs space/inode accounting, human/JSON output"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-duf", "disk-free-table", "filesystem-usage"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "18 tests green; live-verified on real mounts"
+next_milestone = "GitHub publication"
