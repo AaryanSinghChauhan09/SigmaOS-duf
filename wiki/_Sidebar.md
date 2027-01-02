@@ -1,6 +1,7 @@
 ## SigmaOS-duf
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-duf — Development Plan
 - [duf_Wiki](duf_Wiki.md) — SigmaOS-duf Component Wiki
 
 ## Fleet
